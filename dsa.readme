@@ -1,0 +1,72 @@
+1. sorts
+    . bubbleSort: bubblesort sort with adjesent 
+    . insertionSort: 
+    . selectionSort: 
+    . quicksort
+    . mergeSort
+
+2. linkedList
+    . single
+    . doubly
+    . circular in single
+    . circular in double
+
+3.stack 
+    . basic implemantation with all methods
+    . reverse linkedlist using stack
+
+4. queue
+    . implimantaion of all methods
+
+5. hashtable
+
+
+Implement Selection Sort in JavaScript.//
+
+Implement Quick Sort in JavaScript.//
+
+Write a function to implement Merge Sort in JavaScript.//
+
+Implement a Stack in JavaScript using a class (with push, pop, and peek).//
+
+Implement a Queue in JavaScript using a class (with enqueue, dequeue, and front). //
+
+Implement a Hash Table class in JavaScript with set, get, and remove.//
+
+Solve: Sort the array [29, 10, 14, 37, 13] using Selection Sort step by step.//
+
+Solve: Sort the array [8, 3, 1, 7, 0, 10, 2] using Quick Sort (show partitioning).
+
+Demonstrate how collision handling works in a Hash Table (example: using chaining).
+
+
+Find the height (or depth) of a BST. ///
+
+Count the total number of nodes or leaf nodes in a BST. //
+
+Check if a binary tree is a valid BST. //
+
+Convert a sorted array into a balanced BST. // 
+
+Convert a BST into a sorted doubly linked list. //
+
+Find the lowest common ancestor (LCA) of two nodes in a BST.
+
+Find the k-th smallest or k-th largest element in a BST.
+
+Check whether two given BSTs contain the same set of elements.
+
+Merge two BSTs into one balanced BST.
+
+Find the inorder successor and predecessor of a given node.
+
+Serialize and deserialize a BST.
+
+Implement an iterative (stack-based) version of DFS traversals.
+
+
+min spanning tree
+complexity of dfs in graph
+remove duplicates from \\
+
+
